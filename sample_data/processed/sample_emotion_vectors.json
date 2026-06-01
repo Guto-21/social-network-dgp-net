@@ -1,0 +1,5 @@
+[
+  {"post_id": "p001", "anxiety": 8.2, "depression": 3.8, "anger": 2.6, "fear": 8.8, "sadness": 3.1, "disgust": 2.2, "shame": 0.7, "envy": 0.3, "fatigue": 5.6},
+  {"post_id": "p002", "anxiety": 2.1, "depression": 0.8, "anger": 0.4, "fear": 1.9, "sadness": 0.7, "disgust": 0.3, "shame": 0.0, "envy": 0.0, "fatigue": 1.1},
+  {"post_id": "p003", "anxiety": 1.5, "depression": 0.3, "anger": 0.2, "fear": 1.2, "sadness": 0.2, "disgust": 0.1, "shame": 0.0, "envy": 0.0, "fatigue": 0.6}
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sample_post_004",
+    "uid": "anon_user_004",
+    "text": "A neutral public information post.",
+    "parent": null,
+    "reposts_count": 12,
+    "comments_count": 3,
+    "attitudes_count": 5,
+    "followers_count": 800,
+    "friends_count": 120,
+    "verified": false,
+    "gender": "n",
+    "t": 1291221500
+  },
+  {
+    "id": "sample_post_005",
+    "uid": "anon_user_005",
+    "text": "A neutral repost without obvious negative emotion.",
+    "parent": "sample_post_004",
+    "reposts_count": 1,
+    "comments_count": 0,
+    "attitudes_count": 0,
+    "followers_count": 90,
+    "friends_count": 300,
+    "verified": false,
+    "gender": "n",
+    "t": 1291221600
+  }
+]

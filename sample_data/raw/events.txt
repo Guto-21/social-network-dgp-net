@@ -1,0 +1,2 @@
+eid:E001	label:1	sample_post_001 sample_post_002 sample_post_003
+eid:E002	label:0	sample_post_004 sample_post_005

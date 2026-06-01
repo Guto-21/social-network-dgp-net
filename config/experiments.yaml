@@ -1,0 +1,43 @@
+# DGP-Net 实验配置总闸
+model:
+  input_dim: 128
+  hidden_dim: 256
+  num_classes: 2
+  dropout: 0.5
+  # 消融实验开关
+  use_bigcn: true
+  use_gat: true          # false = 切换为 GraphSAGE
+  use_emotion: true      # false = 去除九维情感特征（消融基线）
+
+training:
+  epochs: 50
+  lr: 0.001
+  weight_decay: 5.0e-4
+  batch_size: 32
+  patience: 10           # 早停耐心值
+  class_weight_auto: true
+
+data:
+  emotion_dim: 9
+  user_profile_dim: 10
+  node_feature_dim: 128
+  val_ratio: 0.1
+  test_ratio: 0.2
+  seed: 42
+
+intervention:
+  top_k_recommend: 5
+  threshold_base: 0.5
+  influence_weight: 0.3  # 影响力因子权重
+
+dqn:
+  state_dim: 128
+  action_dim: 10
+  gamma: 0.99
+  epsilon: 1.0
+  epsilon_min: 0.01
+  epsilon_decay: 0.995
+  lr: 0.001
+  memory_size: 10000
+  batch_size: 64
+  target_update_freq: 10

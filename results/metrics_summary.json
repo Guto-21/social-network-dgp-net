@@ -1,0 +1,16 @@
+{
+  "dataset": {
+    "propagation_graphs": 150,
+    "raw_posts": 126706,
+    "valid_samples": 126447,
+    "source": "Weibo rumor event detection dataset; raw data not included in this public repository"
+  },
+  "report_metrics": {
+    "accuracy": 0.9576,
+    "auc": 0.88,
+    "ap": 0.9928,
+    "targeted_high_risk_avg_negative_probability": 0.9999
+  },
+  "ablation_note": "The ablation summary included here is a lightweight public result file reconstructed from the project output. Some simplified variants can outperform the full model on AUC in the current split, so results should be interpreted as model diagnostics rather than a universal ranking.",
+  "intervention_note": "The sample intervention log demonstrates the identify-intervene pipeline. Recommendation scores in the prototype are mainly placeholders when item representations are not fully available."
+}

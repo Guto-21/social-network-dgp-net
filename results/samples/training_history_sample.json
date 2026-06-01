@@ -1,0 +1,25 @@
+{
+  "train": [
+    {
+      "acc": 0.9806642376991993,
+      "f1_macro": 0.49511886923266163,
+      "f1_binary": 0.9902377384653233,
+      "precision": 0.9806642376991993,
+      "recall": 1.0,
+      "auc": 0.5425455757955684,
+      "ap": 0.981998969715566,
+      "loss": 0.010992096737027168
+    },
+    {
+      "acc": 0.9806642376991993,
+      "f1_macro": 0.49511886923266163,
+      "f1_binary": 0.9902377384653233,
+      "precision": 0.9806642376991993,
+      "recall": 1.0,
+      "auc": 0.6956631378553668,
+      "ap": 0.9906453628781522,
+      "loss": 0.009438428562134504
+    }
+  ],
+  "note": "Short public sample. Full training_history.json files are excluded because they are large runtime outputs."
+}

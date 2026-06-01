@@ -1,0 +1,102 @@
+[
+  {
+    "variant": "DGP-Net Full",
+    "desc": "Complete model (BiGCN + GAT + 9-dimensional emotions)",
+    "config": {
+      "use_bigcn": true,
+      "use_gat": true,
+      "use_emotion": true
+    },
+    "test_metrics": {
+      "acc": 0.9698219854469855,
+      "f1_macro": 0.49233991325714477,
+      "f1_binary": 0.9846798265142895,
+      "precision": 0.9698219854469855,
+      "recall": 1.0,
+      "auc": 0.7074023910688529,
+      "ap": 0.9889050558149867,
+      "loss": 0.013336322270333767
+    },
+    "status": "success"
+  },
+  {
+    "variant": "w/o BiGCN",
+    "desc": "Remove bidirectional graph convolution and replace it with one-way GCN",
+    "config": {
+      "use_bigcn": false,
+      "use_gat": true,
+      "use_emotion": true
+    },
+    "test_metrics": {
+      "acc": 0.9698219854469855,
+      "f1_macro": 0.49233991325714477,
+      "f1_binary": 0.9846798265142895,
+      "precision": 0.9698219854469855,
+      "recall": 1.0,
+      "auc": 0.7775264333766777,
+      "ap": 0.991558825744765,
+      "loss": 0.013293493539094925
+    },
+    "status": "success"
+  },
+  {
+    "variant": "w/o GAT",
+    "desc": "Remove graph attention and replace it with GraphSAGE aggregation",
+    "config": {
+      "use_bigcn": true,
+      "use_gat": false,
+      "use_emotion": true
+    },
+    "test_metrics": {
+      "acc": 0.9698219854469855,
+      "f1_macro": 0.49233991325714477,
+      "f1_binary": 0.9846798265142895,
+      "precision": 0.9698219854469855,
+      "recall": 1.0,
+      "auc": 0.8637391273465814,
+      "ap": 0.994931029567138,
+      "loss": 0.013363701291382313
+    },
+    "status": "success"
+  },
+  {
+    "variant": "w/o Emotion",
+    "desc": "Mask the 9-dimensional emotion features and keep graph/profile features",
+    "config": {
+      "use_bigcn": true,
+      "use_gat": true,
+      "use_emotion": false
+    },
+    "test_metrics": {
+      "acc": 0.9698219854469855,
+      "f1_macro": 0.49233991325714477,
+      "f1_binary": 0.9846798265142895,
+      "precision": 0.9698219854469855,
+      "recall": 1.0,
+      "auc": 0.7466833145275722,
+      "ap": 0.9906182443030928,
+      "loss": 0.013327620923519135
+    },
+    "status": "success"
+  },
+  {
+    "variant": "Baseline (GCN+SAGE)",
+    "desc": "Basic baseline: one-way GCN + GraphSAGE without emotion features",
+    "config": {
+      "use_bigcn": false,
+      "use_gat": false,
+      "use_emotion": false
+    },
+    "test_metrics": {
+      "acc": 0.9698219854469855,
+      "f1_macro": 0.49233991325714477,
+      "f1_binary": 0.9846798265142895,
+      "precision": 0.9698219854469855,
+      "recall": 1.0,
+      "auc": 0.7821224003566576,
+      "ap": 0.9915789293498312,
+      "loss": 0.01163538172841072
+    },
+    "status": "success"
+  }
+]

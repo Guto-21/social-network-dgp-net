@@ -1,0 +1,35 @@
+{
+  "sample_post_001": {
+    "anxiety": 0.6,
+    "depression": 0.0,
+    "anger": 0.0,
+    "fear": 1.9,
+    "sadness": 1.5,
+    "disgust": 0.0,
+    "shame": 0.3,
+    "envy": 1.0,
+    "fatigue": 1.8
+  },
+  "sample_post_002": {
+    "anxiety": 0.0,
+    "depression": 0.0,
+    "anger": 8.0,
+    "fear": 0.0,
+    "sadness": 0.0,
+    "disgust": 5.0,
+    "shame": 0.0,
+    "envy": 0.0,
+    "fatigue": 0.0
+  },
+  "sample_post_003": {
+    "anxiety": 0.0,
+    "depression": 0.0,
+    "anger": 0.0,
+    "fear": 0.0,
+    "sadness": 0.0,
+    "disgust": 0.0,
+    "shame": 0.0,
+    "envy": 0.0,
+    "fatigue": 0.0
+  }
+}
